@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -16,7 +16,6 @@
         <section class="informacion-personal">
             <h2>👤 Información Personal</h2>
             <p>📌 Nombre: <strong>Giovanny Gomez</strong></p>
-            <p>🎂 Edad: <strong>26 años</strong></p>
             <p>💻 Profesión: <strong>Tecnico en sistemas</strong></p>
             <p>🌎 Ubicación: <strong>Cali, Colombia</strong></p>
             <p>✉️ Email: <strong>giovanny_gomez2@hotmail.com</strong></p>
@@ -25,7 +24,7 @@
                     target="_blank">Escribeme al WhatsApp</a>
                 <img src="./Images/Whatsapp icono.ico" alt="WhatsApp" class="whatsapp-icono">
             </p>
-            <img class="imagen-tecnico" src="./Images/Tecnico en sistemas.avif" alt="Tecnico en sistemas">
+            <img class="perfil-imagen" src="./Images/Tecnico en sistemas.avif" alt="Tecnico en sistemas">
         </section>
         <section class="sobre-mi">
             <h2>Sobre mí</h2>
@@ -46,24 +45,30 @@
                 <li>Seguridad informática básica</li>
             </ul>
         </section>
-        <section class="opciones">
+        <div class="opciones">
             <h2>Contáctame</h2>
             <form class="formulario-contacto">
                 <label for="Nombre">Nombre: </label><br>
                 <input type="text" id="Nombre" name="Nombre" required placeholder="Escribe tu nombre: "><br>
                 <label for="Email">Correo Electrónico: </label><br>
                 <input type="email" id="Email" name="Email" required placeholder="Escribe tu correo electrónico: "><br>
+                <label for="Asunto">Asunto: </label><br>
+                <select id="Asunto" name="Asunto" required>
+                    <option value="" disabled selected>¿En qué puedo ayudarte?</option>
+                    <option value="Consulta">Consulta</option>
+                    <option value="Oferta de Trabajo">Oferta de Trabajo</option>
+                    <option value="Solicitud de Soporte">Solicitud de Soporte</option>
+                </select>
                 <label for="Mensaje">Mensaje: </label><br>
                 <textarea id="Mensaje" name="Mensaje" rows="4" required
                     placeholder="Escribe tu mensaje aquí..."></textarea><br>
                 <input type="submit" value="Enviar">
             </form>
-        </section>
+        </div>
     </main>
     <footer>
         <p>© 2025 Mi Perfil Profesional. Todos los derechos reservados.</p>
     </footer>
-    <script src="./JS/main.js"></script>
 </body>
 
 </html>
